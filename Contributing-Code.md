@@ -1,4 +1,4 @@
-#Want to submit code to the Demo Data project? Awesome!
+# Want to submit code to the Demo Data project? Awesome!
 Here's how to get started:
 1. Fork this repo and then clone to your local dev env
 2. in the root directory run `virtualenv venv` to setup your virtualenvironment
@@ -8,7 +8,7 @@ Here's how to get started:
 
 You now have a local copy of code you can hack on.
 
-##Housekeeping
+## Housekeeping
 1. Never work on `master`, branch from `develop`
 2. Document your function calls
 3. Unit testing will get your code in faster (Though no unit tests actually exist yet)
