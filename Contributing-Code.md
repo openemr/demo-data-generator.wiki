@@ -12,6 +12,6 @@
 You now have a local copy of code you can hack on.
 
 ## Housekeeping
-1. Never work on `master`, branch from `develop`
+1. Never work on `master`, always branch from `develop`
 2. Document your function calls
 3. Unit testing will get your code in faster (Though no unit tests actually exist yet)
