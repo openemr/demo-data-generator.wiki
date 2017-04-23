@@ -1,5 +1,4 @@
-# Want to submit code to the Demo Data project? Awesome!
-Here's how to get started:
+## How to get started
 1. Fork this repo and then clone to your local dev env
 2. in the root directory run `virtualenv venv` to setup your virtualenvironment
 3. `. venv/bin/activate`
